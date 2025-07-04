@@ -5,12 +5,12 @@ const TRACKS = [
 		cover: 'https://cdn.pixabay.com/audio/2025/05/29/12-35-32-759_200x200.jpg',
 		src: './songs/eona.mp3',
 	},
-	{
-		title: 'Jungle Waves (Drum&Bass Electronic Inspiring Promo)',
-		artist: 'DIMMYSAD',
-		cover: 'https://cdn.pixabay.com/audio/2025/05/21/12-47-01-748_200x200.jpg',
-		src: './songs/jungle-waves.mp3',
-	},
+	// {
+	// 	title: 'Jungle Waves (Drum&Bass Electronic Inspiring Promo)',
+	// 	artist: 'DIMMYSAD',
+	// 	cover: 'https://cdn.pixabay.com/audio/2025/05/21/12-47-01-748_200x200.jpg',
+	// 	src: './songs/jungle-waves.mp3',
+	// },
 	{
 		title: 'Brain Implant (Cyberpunk Sci-Fi Trailer Action Intro)',
 		artist: 'soundbay',
