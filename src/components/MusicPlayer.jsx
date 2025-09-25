@@ -47,7 +47,7 @@ const MusicPlayer = () => {
 
 	return (
 		<div className='music-player-container'>
-			<h1>Music Player 🔊</h1>
+			
 			<div className='music-player-wrapper'>
 				<div className='music-player-content'>
 					<img src={cover} alt='cover-img' className='music-cover' />
