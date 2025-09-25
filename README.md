@@ -42,9 +42,6 @@ Groovo/
 
 Clone the repository:
 
-git clone https://github.com/yourusername/groovo.git
-
-
 Navigate to the project folder:
 
 cd groovo
